@@ -1,8 +1,9 @@
 <?php
 
 /**
- * Short intro texts at the top of the price-list pages (SEO: "muški/ženski frizer Niš").
- * Keyed by page slug, like related-links.php. Called at the start of the pricing-table block.
+ * Short intro texts on the price-list and gallery pages (SEO: "muški/ženski frizer Niš").
+ * Keyed by page slug, like related-links.php. Called at the start of the pricing-table block
+ * and under the title of the filtering-gallery block.
  * Each entry is a list of paragraphs; simple inline HTML (links, <strong>) is allowed.
  */
 function frizer_page_intros() {
@@ -21,6 +22,18 @@ function frizer_page_intros() {
             'Ženski frizer u centru Niša, u Jugovićevoj 1. Radimo žensko šišanje i feniranje, farbanje, izvlačenje pramenova, balejaž i šatiranje, minival i mokre lokne, svečane frizure i punđe, kao i negu i botoks kose.',
             sprintf(
                 'Cene svih ženskih usluga su ispod; kod nekih usluga cena zavisi od dužine kose. Za termin nas <a href="%s">pozovite telefonom</a>. Radimo radnim danima od 9:30 do 20:00 i subotom od 9:00 do 16:00, nedeljom ne radimo.',
+                $contact
+            ),
+        ],
+        'muske-frizure' => [
+            sprintf(
+                'Muške frizure iz našeg salona u centru Niša: fade i podšišane strane, šare urezane mašinicom, kovrdžava kosa sa fade prelazom i klasične frizure sa razdeljkom. Termin za muško šišanje možete <a href="%s">zakazati online</a>.',
+                $booking
+            ),
+        ],
+        'zenske-frizure' => [
+            sprintf(
+                'Ženske frizure iz našeg salona u centru Niša: kratko i stepenasto šišanje, farbanje, kovrdže i minival, feniranje i talasi. Za termin nas <a href="%s">pozovite telefonom</a>.',
                 $contact
             ),
         ],

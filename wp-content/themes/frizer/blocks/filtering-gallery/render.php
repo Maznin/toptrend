@@ -32,6 +32,8 @@ if (is_array($data)) {
 				<?php _e('Top Trend Galerija', 'frizer'); ?>
 			</span>
 			<h2 class="section-title mb-60">Pogledajte naše radove</h2>
+			<?php frizer_page_intro(); ?>
+			<?php if (count($filters) > 1) : // only "Sve" means there is nothing to filter ?>
 			<div class="filter-controls-wrap">
 				<ul class="filter-controls">
 					<?php foreach ($filters as $filter_key => $filter_label): ?>
@@ -41,6 +43,7 @@ if (is_array($data)) {
 					<?php endforeach; ?>
 				</ul>
 			</div>
+			<?php endif; ?>
 			<div class="filter-container">
 				<?php while (have_rows('gallery')): the_row();
 					$img = get_sub_field("image");

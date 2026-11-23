@@ -225,7 +225,7 @@
 
 // Intro text at the top of the price-list pages (functions/page-intros.php)
 // The section's usual 90/150px top padding is too much above text.
-.section-padding:has(> .container > .page-intro) {
+.section-padding:has(.page-intro) {
     padding-top: 50px;
 
     @include respond-to(sm) {
@@ -246,4 +246,9 @@
         color: var(--c-white);
         text-decoration: underline;
     }
+}
+
+// Gallery pages: the intro sits between the section title and the filters
+.section-title:has(+ .page-intro) {
+    margin-bottom: 25px;
 }
