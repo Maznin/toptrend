@@ -6,6 +6,8 @@
 <section class="pricing-table section-padding">
 	<div class="container pricing-table__inner">
 
+		<?php frizer_page_intro(); ?>
+
 		<?php if (!empty($services)) : ?>
 			<div class="pricing-table__list">
 				<?php foreach ($services as $service) : ?>

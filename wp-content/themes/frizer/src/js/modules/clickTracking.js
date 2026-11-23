@@ -20,6 +20,7 @@ const LOCATIONS = [
   ['.header', 'header'],
   ['.slideout', 'sidebar'],
   ['.hero', 'hero'],
+  ['.page-intro', 'intro'],
   ['.pricing-table', 'pricing'],
   ['.related-page-link', 'page_buttons'],
   ['.working-hours', 'working_hours'],

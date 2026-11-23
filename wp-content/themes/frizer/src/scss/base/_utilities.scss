@@ -222,3 +222,28 @@
 .related-page-link {
     margin-top: 50px;
 }
+
+// Intro text at the top of the price-list pages (functions/page-intros.php)
+// The section's usual 90/150px top padding is too much above text.
+.section-padding:has(> .container > .page-intro) {
+    padding-top: 50px;
+
+    @include respond-to(sm) {
+        padding-top: 70px;
+    }
+}
+
+.page-intro {
+    max-width: 760px;
+    margin: 0 auto 40px;
+    text-align: center;
+
+    p:not(:last-child) {
+        margin-bottom: 12px;
+    }
+
+    a {
+        color: var(--c-white);
+        text-decoration: underline;
+    }
+}

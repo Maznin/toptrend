@@ -16,4 +16,5 @@ require_once THEME_PATH . '/functions/amelia.php';
 require_once THEME_PATH . '/functions/banner-handler.php';
 require_once THEME_PATH . '/functions/booking-cta.php';
 require_once THEME_PATH . '/functions/related-links.php';
+require_once THEME_PATH . '/functions/page-intros.php';
 require_once THEME_PATH . '/blocks/register-acf-blocks.php';
