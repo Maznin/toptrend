@@ -14,7 +14,7 @@ function frizer_page_intros() {
         'muske-usluge' => [
             'Muški frizer u centru Niša, u Jugovićevoj 1. Šišamo klasično, mašinicom i na fade, brijemo, oblikujemo i farbamo bradu, a radimo i farbanje kose i tretmane protiv peruti i opadanja kose.',
             sprintf(
-                'Cene svih muških usluga su ispod. Termin možete <a href="%s">zakazati online</a>: kliknite „Zakaži“ pored usluge i izaberite slobodan termin. Radimo radnim danima od 9:30 do 20:00 i subotom od 9:00 do 16:00.',
+                'Cene svih muških usluga su ispod. Termin možete <a href="%s">zakazati online</a>: kliknite „Zakaži“ pored usluge i izaberite slobodan termin. Radimo radnim danima od 9:30 do 20:00 i subotom od 9:00 do 16:00, nedeljom ne radimo.',
                 $booking
             ),
         ],

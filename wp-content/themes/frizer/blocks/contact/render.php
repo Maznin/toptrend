@@ -47,6 +47,23 @@ $email = $data['email'] ?? '';
 						</div>
 					</div>
 				<?php endif; ?>
+
+				<div class="contact__info__item contact__info__item--hours">
+					<div>
+						<div class="label"><?php _e('Radno vreme', 'frizer'); ?></div>
+						<div class="value value--text"><?php echo esc_html(frizer_hours_text()); ?></div>
+					</div>
+				</div>
+
+				<div class="contact__info__item contact__info__item--booking">
+					<div>
+						<div class="label"><?php _e('Zakazivanje', 'frizer'); ?></div>
+						<div class="value value--text">
+							<a href="<?php echo esc_url(frizer_booking_url()); ?>"><?php _e('Muške usluge zakažite online', 'frizer'); ?></a>.
+							<?php _e('Ženske usluge zakazujete telefonom.', 'frizer'); ?>
+						</div>
+					</div>
+				</div>
 			</div>
 		</div>
 		<div class="contact__form">
@@ -54,3 +71,5 @@ $email = $data['email'] ?? '';
 		</div>
 	</div>
 </section>
+
+<?php frizer_page_faq(); ?>

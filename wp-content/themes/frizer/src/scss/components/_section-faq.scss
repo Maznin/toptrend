@@ -1,0 +1,40 @@
+@use '../abstracts/index' as *;
+
+// "Česta pitanja" on the Kontakt page (functions/faq.php). Plain, always-visible
+// questions and answers: the text must be readable without any clicks.
+.faq {
+    &__inner {
+        max-width: 860px;
+    }
+
+    .section-title {
+        margin-bottom: 40px;
+    }
+
+    &__item {
+        padding: 22px 0;
+        border-top: 1px solid var(--c-neutral-800);
+
+        &:last-child {
+            border-bottom: 1px solid var(--c-neutral-800);
+        }
+    }
+
+    &__question {
+        color: var(--c-white);
+        font-family: var(--font-main);
+        font-size: var(--fs-7);
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+
+    &__answer {
+        margin: 0;
+        line-height: 1.6;
+
+        a {
+            color: var(--c-white);
+            text-decoration: underline;
+        }
+    }
+}
