@@ -3,6 +3,11 @@
 // "Česta pitanja" on the Kontakt page (functions/faq.php). Plain, always-visible
 // questions and answers: the text must be readable without any clicks.
 .faq {
+    // The contact section right above already has its own bottom padding
+    &.section-padding {
+        padding-top: 0;
+    }
+
     &__inner {
         max-width: 860px;
     }
@@ -29,6 +34,7 @@
     }
 
     &__answer {
+        color: var(--c-neutral-300);
         margin: 0;
         line-height: 1.6;
 

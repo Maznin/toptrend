@@ -8,3 +8,8 @@
         margin-top: -200px;
     }
 }
+
+// The pull-up is meant for a map right after the contact section, not after the FAQ
+.faq + .google-map {
+    margin-top: 0;
+}
