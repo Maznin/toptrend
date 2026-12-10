@@ -1,6 +1,6 @@
 @use '../abstracts/index' as *;
 
-// "Česta pitanja" on the Kontakt page (functions/faq.php). Plain, always-visible
+// "Česta pitanja" block (blocks/faq, functions/faq.php). Plain, always-visible
 // questions and answers: the text must be readable without any clicks.
 .faq {
     // The contact section right above already has its own bottom padding
@@ -37,6 +37,18 @@
         color: var(--c-neutral-300);
         margin: 0;
         line-height: 1.6;
+
+        // The editor wraps answers in <p>: keep the answer's own colour and spacing
+        p {
+            color: inherit;
+            font-size: inherit;
+            line-height: inherit;
+            margin: 0;
+
+            &:not(:last-child) {
+                margin-bottom: 12px;
+            }
+        }
 
         a {
             color: var(--c-white);

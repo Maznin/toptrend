@@ -11,6 +11,7 @@ function frizer_register_all_blocks() {
         'filtering-gallery',
         'pricing-table',
         'contact',
+        'faq',
         'google-map'
         // Add more block.json paths here
     );

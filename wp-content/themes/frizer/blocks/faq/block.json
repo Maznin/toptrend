@@ -1,0 +1,16 @@
+{
+    "name": "acf/faq",
+    "title": "FAQ",
+    "description": "Pitanja i odgovori, sa FAQ podacima za Google",
+    "category": "frizer-custom-blocks",
+    "icon": "editor-help",
+    "keywords": ["faq", "pitanja", "odgovori"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "render.php"
+    },
+    "supports": {
+        "align": false,
+        "multiple": false
+    }
+}

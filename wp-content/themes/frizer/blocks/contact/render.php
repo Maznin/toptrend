@@ -8,9 +8,6 @@ $email = $data['email'] ?? '';
 <section class="contact section-padding">
 	<div class="container contact__inner">
 		<div class="contact__info">
-			<span class="section-subtitle">
-				<?php _e('Kontakt', 'frizer') ?>
-			</span>
 			<h2 class="section-title working-hours__title">
 				Kontaktirajte nas ili rezervišite
 			</h2>
@@ -59,8 +56,8 @@ $email = $data['email'] ?? '';
 					<div>
 						<div class="label"><?php _e('Zakazivanje', 'frizer'); ?></div>
 						<div class="value value--text">
-							<a href="<?php echo esc_url(frizer_booking_url()); ?>"><?php _e('Muške usluge zakažite online', 'frizer'); ?></a>.
-							<?php _e('Ženske usluge zakazujete telefonom.', 'frizer'); ?>
+							<a href="<?php echo esc_url(frizer_booking_url()); ?>"><?php _e('Zakažite online', 'frizer'); ?></a>
+							<?php _e('(muške i ženske usluge) ili nas pozovite.', 'frizer'); ?>
 						</div>
 					</div>
 				</div>
@@ -71,5 +68,3 @@ $email = $data['email'] ?? '';
 		</div>
 	</div>
 </section>
-
-<?php frizer_page_faq(); ?>
