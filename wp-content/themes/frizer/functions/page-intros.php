@@ -21,7 +21,8 @@ function frizer_page_intros() {
         'zenske-usluge' => [
             'Ženski frizer u centru Niša, u Jugovićevoj 1. Radimo žensko šišanje i feniranje, farbanje, izvlačenje pramenova, balejaž i šatiranje, minival i mokre lokne, svečane frizure i punđe, kao i negu i botoks kose.',
             sprintf(
-                'Cene svih ženskih usluga su ispod; kod nekih usluga cena zavisi od dužine kose. Za termin nas <a href="%s">pozovite telefonom</a>. Radimo radnim danima od 9:30 do 20:00 i subotom od 9:00 do 16:00, nedeljom ne radimo.',
+                'Cene svih ženskih usluga su ispod; kod nekih usluga cena zavisi od dužine kose. Termin možete <a href="%s">zakazati online</a> ili nas <a href="%s">pozovite</a>. Radimo radnim danima od 9:30 do 20:00 i subotom od 9:00 do 16:00, nedeljom ne radimo.',
+                $booking,
                 $contact
             ),
         ],
@@ -33,7 +34,8 @@ function frizer_page_intros() {
         ],
         'zenske-frizure' => [
             sprintf(
-                'Ženske frizure iz našeg salona u centru Niša: kratko i stepenasto šišanje, farbanje, kovrdže i minival, feniranje i talasi. Za termin nas <a href="%s">pozovite telefonom</a>.',
+                'Ženske frizure iz našeg salona u centru Niša: kratko i stepenasto šišanje, farbanje, kovrdže i minival, feniranje i talasi. Termin možete <a href="%s">zakazati online</a> ili nas <a href="%s">pozovite</a>.',
+                $booking,
                 $contact
             ),
         ],
