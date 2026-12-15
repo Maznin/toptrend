@@ -3,9 +3,13 @@ name: Deploy Frizer theme
 # development -> Development, production -> Production (theme paths). main is stale and never deploys.
 # Builds the theme (npm ci && npm run build) and deploys it through the shared workflow in
 # Maznin/deploy-workflows (exact version tag). src/img and src/fonts ARE deployed.
-# The push: trigger is added back (and deploy-theme.yml deleted) once the manual runs are checked.
 
 on:
+  push:
+    branches: [development, production]
+    paths:
+      - 'wp-content/themes/frizer/**'
+      - '.github/workflows/deploy.yml'
   workflow_dispatch:
     inputs:
       target_environment:

@@ -17,7 +17,6 @@ node_modules/
 !project.json
 !.github/
 !.github/workflows/
-!.github/workflows/deploy-theme.yml
 !.github/workflows/deploy.yml
 !wp-content/
 
